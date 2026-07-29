@@ -1,0 +1,255 @@
+{
+ "schema": 1,
+ "entries": [
+  {
+   "id": 1,
+   "date_run": "2026-07-16",
+   "window": [
+    "2024-01-02",
+    "2024-12-31"
+   ],
+   "label": "2024跨牛熊",
+   "regime": "euphoric",
+   "regime_info": {
+    "climax_days": 141
+   },
+   "metrics": {
+    "period": "2024-01-02~2024-12-31",
+    "trading_days": 242,
+    "n_v2": 326,
+    "n_v3": 311,
+    "dropped": 15,
+    "b_dropped": 7,
+    "v2_port": 1.541966703370403,
+    "v3_port_open": 1.3518224113278814,
+    "v3_port_dyn": 1.344916912840002,
+    "v2_wr": 0.5858895705521472,
+    "v2_mean": 0.015861334816475406,
+    "v2_high_port": 7.459742257245306,
+    "v2_high_wr": 0.7699386503067485,
+    "b_wr_v2": 0.6842105263157895,
+    "v2_mdd": -0.143283770429676,
+    "v3_mdd": -0.11228980453546711,
+    "v2_maxloss": 4,
+    "v3_maxloss": 3,
+    "v4_port": 1.23361376118203,
+    "v4_wr": 0.5661764705882353,
+    "v4_mdd": -0.08974632904723445,
+    "idx_bear_days": 110,
+    "idx_bear_v2_avg": 0.0010706623159627633,
+    "stage_dist": {
+     "start": 8,
+     "ice": 15,
+     "ferment": 69,
+     "climax": 141,
+     "recession": 9
+    }
+   }
+  },
+  {
+   "id": 2,
+   "date_run": "2026-07-16",
+   "window": [
+    "2025-01-02",
+    "2025-12-31"
+   ],
+   "label": "2025全年",
+   "regime": "euphoric",
+   "regime_info": {
+    "climax_days": 113
+   },
+   "metrics": {
+    "period": "2025-01-02~2025-12-31",
+    "trading_days": 243,
+    "n_v2": 5291,
+    "n_v3": 5134,
+    "dropped": 157,
+    "b_dropped": 59,
+    "v2_port": 12.17032523805376,
+    "v3_port_open": 7.308018514762059,
+    "v3_port_dyn": 7.367091096052807,
+    "v2_wr": 0.6097146097146097,
+    "v2_mean": 0.018272617229694876,
+    "v2_high_port": 433.83308822875244,
+    "v2_high_wr": 0.7798147798147799,
+    "b_wr_v2": 0.6128133704735376,
+    "v2_mdd": -0.012423631022211223,
+    "v3_mdd": -0.014196416886631202,
+    "v2_maxloss": 2,
+    "v3_maxloss": 2,
+    "v4_port": 4.5032113735632695,
+    "v4_wr": 0.6110689916603488,
+    "v4_mdd": -0.01419641688663098,
+    "idx_bear_days": 62,
+    "idx_bear_v2_avg": 0.010481516291688529,
+    "stage_dist": {
+     "start": 8,
+     "climax": 113,
+     "ferment": 110,
+     "recession": 10,
+     "ice": 2
+    }
+   }
+  },
+  {
+   "id": 3,
+   "date_run": "2026-07-16",
+   "window": [
+    "2026-01-05",
+    "2026-07-15"
+   ],
+   "label": "2026H1",
+   "regime": "euphoric",
+   "regime_info": {
+    "climax_days": 57
+   },
+   "metrics": {
+    "period": "2026-01-05~2026-07-15",
+    "trading_days": 127,
+    "n_v2": 3620,
+    "n_v3": 3471,
+    "dropped": 149,
+    "b_dropped": 47,
+    "v2_port": 2.6121988467348873,
+    "v3_port_open": 1.9841202652454397,
+    "v3_port_dyn": 2.0034830116586337,
+    "v2_wr": 0.5734806629834254,
+    "v2_mean": 0.013500668511797825,
+    "v2_high_port": 12.765590226220588,
+    "v2_high_wr": 0.7411602209944751,
+    "b_wr_v2": 0.5966183574879227,
+    "v2_mdd": -0.008987622022065156,
+    "v3_mdd": -0.010359050175058115,
+    "v2_maxloss": 2,
+    "v3_maxloss": 3,
+    "v4_port": 1.8822272081326632,
+    "v4_wr": 0.582302568981922,
+    "v4_mdd": -0.010359050175058115,
+    "idx_bear_days": 14,
+    "idx_bear_v2_avg": 0.0048233613631065595,
+    "stage_dist": {
+     "climax": 57,
+     "start": 13,
+     "recession": 9,
+     "ferment": 48
+    }
+   }
+  },
+  {
+   "id": 4,
+   "date_run": "2026-07-16",
+   "type": "oos_validation",
+   "label": "新规则OOS验证(2024发现/2025-2026验证)",
+   "method": "固定新规则(梯队>=3+lb2-5+hs>=2) + WF网格搜索(12组合)",
+   "regime": "euphoric(全样本多头体制)",
+   "metrics": {
+    "discovery_year": "2024",
+    "discovery_lift_pp": 9.2,
+    "validate_2025_lift_pp": 5.8,
+    "validate_2025_mult_x": 2.68,
+    "validate_2025_n": 583,
+    "validate_2026_lift_pp": 11.0,
+    "validate_2026_mult_x": 3.09,
+    "validate_2026_n": 332,
+    "avg_oos_lift_pp": 8.4,
+    "wf1_2025_oos_lift_pp": 3.1,
+    "wf1_2026_oos_lift_pp": 2.1,
+    "wf2_2026_oos_lift_pp": 12.2,
+    "verdict": "VERIFIED-OOS-ROBUST"
+   }
+  },
+  {
+   "id": 5,
+   "date_run": "2026-07-16",
+   "type": "winrate_improvement",
+   "label": "Tier-1换手上限落地 + Tier-2 OOS验证",
+   "method": "Tier-1: hs 2%-12% 上限; Tier-2: 流通40-130+lb∈{3,4}+梯队≥4, 2024+2025训→2026验",
+   "regime": "euphoric(全样本多头体制)",
+   "metrics": {
+    "tier1_base_wr": 68.4,
+    "tier1_new_wr": 75.6,
+    "tier1_lift_pp": 7.2,
+    "tier1_mean_base": 3.21,
+    "tier1_mean_new": 3.9,
+    "tier1_yr_consistent": true,
+    "tier1_status": "IMPLEMENTED-v4.1.1",
+    "tier2_oos_train_lift_pp": 1.5,
+    "tier2_oos_test_lift_pp": 10.8,
+    "tier2_oos_test_wr": 79.5,
+    "tier2_oos_test_n": 39,
+    "tier2_verdict": "PASS-OOS",
+    "tier2_status": "CANDIDATE-v4.2 (样本39笔需监控)"
+   }
+  },
+  {
+   "id": 6,
+   "date_run": "2026-07-16",
+   "type": "winrate_deep_oos",
+   "label": "候选C落地+候选A/B OOS验证",
+   "method": "候选C:hs2-7%;候选A:hs2-7%+梯队>=4;候选B:hs2-7%+梯队>=4+lb3-4,2024+2025训→2026验",
+   "regime": "euphoric(全样本多头体制)",
+   "metrics": {
+    "candidateC_base_wr": 75.4,
+    "candidateC_new_wr": 79.6,
+    "candidateC_lift_pp": 4.2,
+    "candidateC_status": "IMPLEMENTED-v4.1.2",
+    "candA_train_lift_pp": 8.3,
+    "candA_test_lift_pp": -2.7,
+    "candA_verdict": "FAIL-OVERFIT",
+    "candB_train_lift_pp": 12.1,
+    "candB_test_lift_pp": 8.8,
+    "candB_test_n": 17,
+    "candB_verdict": "WEAK-OOS"
+   }
+  },
+  {
+   "id": 7,
+   "date_run": "2026-07-16",
+   "type": "g4_index_gate_integration",
+   "label": "G4指数门接入现有回测(2024-2026多头体制) + 固化v4.1.3规则8",
+   "method": "v4.1.2宇宙(289笔/186买入日) + G4门(上证收盘<20ma或单日跌>3%空仓) + backtest.py组合模拟(等权/60%仓)",
+   "regime": "euphoric(2024-2026全多头体制)",
+   "solidified": true,
+   "solidified_into": "v4.1.3 规则8 (默认开启)",
+   "metrics": {
+    "base_total_x": 304.59,
+    "g4_total_x": 304.59,
+    "delta_pp": 0.0,
+    "base_mdd_pct": 7.0,
+    "g4_mdd_pct": 7.0,
+    "base_wr_pct": 79.6,
+    "g4_wr_pct": 79.6,
+    "g4_triggered_days": 0,
+    "buy_days": 186,
+    "g4_trigger_rate_pct": 0.0,
+    "verdict": "ZERO_COST_SAFETY_LAYER-VERIFIED"
+   }
+  },
+  {
+   "id": 8,
+   "date_run": "2026-07-16",
+   "type": "v42_candidate_rule",
+   "label": "顶反削弱板块效应 → v4.2 候选规则9",
+   "method": "弱市子集反转测试(weak_regime_reversal.py)实证 + czsc 顶背驰触发测试(czsc_signal_oos.py)",
+   "regime": "euphoric(全样本多头体制) + 单段顶反(2024-10-08, n=397)",
+   "solidified": false,
+   "candidate_status": "CANDIDATE-v4.2 (默认不启用, 待 OOS 验证)",
+   "prompt_ref": "超短线选股提示词_v4.md 规则9 + 顶部校准条; SKILL.md H15",
+   "metrics": {
+    "phenomenon_verified": true,
+    "topreversal_window": "2024-10-08~2024-11-01",
+    "base_wr_pct": 52.1,
+    "n_topreversal": 397,
+    "tier3_wr_pct_topreversal": 20.1,
+    "three_signal_combo_wr_pct_topreversal": 5.4,
+    "fullsample_tier3_wr_pct": 65.6,
+    "control_windows_tier3_still_valid_pct": "81.6/62.9/68.0 (崩盘/关税/小盘杀)",
+    "czsc_trigger_test": "FIXED (列名bug vol→volume 误改名致 0/289 假阴性; 修复后 276/289 可算). F2「剔除顶背驰」PASS-OOS(验证77.4% vs 基线75.7%, +1.7pp, n=106) → 作为独立 v4.2 买侧候选增强; 顶背驰信号牛市极稀疏(14/276触发), 规则9体制触发仍用指数形态",
+    "f2_filter_oos": {"verdict": "PASS-OOS", "test_wr_pct": 77.4, "base_wr_pct": 75.7, "delta_pp": 1.7, "test_n": 106, "status": "v4.2候选买侧增强(待定是否固化)"},
+    "candidate_trigger": "指数高开低走形态(高开>1%+收阴+收盘<前收, 复用G4的sh000001日线) + 广度极值反转(LU>=120后转跌)",
+    "oos_verdict": "PENDING (规则9降级有效性仅1段顶反样本; 需 tushare 补 2015/2018/2021 顶反段重测)"
+   }
+  }
+ ]
+
+}

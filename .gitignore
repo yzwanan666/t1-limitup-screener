@@ -1,0 +1,23 @@
+# ===== 临时产物（实跑测试报告 / 工具默认输出，不进版本库）=====
+_test_run*.md
+超短线选股_*.md
+
+# ===== 凭证 / 隐私 =====
+.tushare_token
+*.token
+
+# ===== 运行缓存（不进版本库，运行时自动重建）=====
+*.json
+!回测/研究/evolution_ledger.json
+.cache/
+
+# ===== WorkBuddy 内部数据（非交易代码，不进库）=====
+.workbuddy/
+
+# ===== Python =====
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.DS_Store

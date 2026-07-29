@@ -1,0 +1,26 @@
+name: 功能请求
+description: 对选股逻辑 / 报告格式 / 脚本的改进建议
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: 背景与问题
+      description: 现有能力缺什么，解决什么场景
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: 建议方案
+      description: 你希望怎么改，预期行为是什么
+    validations:
+      required: true
+  - type: checkboxes
+    id: stdlib
+    attributes:
+      label: 约束确认
+      options:
+        - label: 我理解本项目仅依赖 Python 标准库，新增功能不应引入第三方依赖
+          required: true

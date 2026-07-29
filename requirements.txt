@@ -1,0 +1,9 @@
+# t1-limitup-screener
+#
+# 本工具（scripts/screen.py）仅依赖 Python 标准库：
+#   urllib / json / datetime / collections
+# 无需安装任何第三方包，也不需要 token。
+#
+# 运行要求：Python 3.10+（仅因少量语法；标准库调用 3.8+ 即可）。
+#
+# 说明：knowledge/ 与 回测/ 下的方法论文档为参考资料，运行工具本身不需要它们。
